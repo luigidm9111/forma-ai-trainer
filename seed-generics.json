@@ -1,0 +1,116 @@
+[
+  {
+    "title": "Full body · Ripartenza",
+    "body": "Esempio generale per adulti, non una prescrizione individuale: validare con istruttore in base a salute ed esperienza. Tre sedute non consecutive, riscaldamento 5–10 minuti; carichi gestibili, 2–3 ripetizioni in riserva, fermarsi in caso di dolore. Plank: 2–3 × 20–30 secondi. ",
+    "tag": "Full body · esempio",
+    "minutes": 35,
+    "days": [
+      {
+        "title": "Full body A",
+        "keys": [
+          "Bodyweight_Squat",
+          "Incline_Push-Up",
+          "Seated_Cable_Rows",
+          "Butt_Lift_Bridge",
+          "Dead_Bug"
+        ]
+      },
+      {
+        "title": "Full body B",
+        "keys": [
+          "Goblet_Squat",
+          "Dumbbell_Shoulder_Press",
+          "Wide-Grip_Lat_Pulldown",
+          "Butt_Lift_Bridge",
+          "Plank"
+        ]
+      },
+      {
+        "title": "Full body C",
+        "keys": [
+          "Bodyweight_Squat",
+          "Incline_Push-Up",
+          "One-Arm_Dumbbell_Row",
+          "Single_Leg_Glute_Bridge",
+          "Dead_Bug"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Full body · Palestra equilibrata",
+    "body": "Esempio generale per adulti, non una prescrizione individuale: validare con istruttore in base a salute ed esperienza. Tre sedute non consecutive, riscaldamento 5–10 minuti; carichi gestibili, 2–3 ripetizioni in riserva, fermarsi in caso di dolore. Plank: 2–3 × 20–30 secondi. ",
+    "tag": "Full body · esempio",
+    "minutes": 45,
+    "days": [
+      {
+        "title": "Full body A",
+        "keys": [
+          "Leg_Press",
+          "Incline_Dumbbell_Press",
+          "Seated_Cable_Rows",
+          "Romanian_Deadlift",
+          "Plank"
+        ]
+      },
+      {
+        "title": "Full body B",
+        "keys": [
+          "Goblet_Squat",
+          "Dumbbell_Shoulder_Press",
+          "Wide-Grip_Lat_Pulldown",
+          "Butt_Lift_Bridge",
+          "Dead_Bug"
+        ]
+      },
+      {
+        "title": "Full body C",
+        "keys": [
+          "Leg_Press",
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "One-Arm_Dumbbell_Row",
+          "Romanian_Deadlift",
+          "Pallof_Press"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Full body · Manubri e corpo libero",
+    "body": "Esempio generale per adulti, non una prescrizione individuale: validare con istruttore in base a salute ed esperienza. Tre sedute non consecutive, riscaldamento 5–10 minuti; carichi gestibili, 2–3 ripetizioni in riserva, fermarsi in caso di dolore. Plank: 2–3 × 20–30 secondi. ",
+    "tag": "Full body · esempio",
+    "minutes": 40,
+    "days": [
+      {
+        "title": "Full body A",
+        "keys": [
+          "Goblet_Squat",
+          "Incline_Push-Up",
+          "One-Arm_Dumbbell_Row",
+          "Butt_Lift_Bridge",
+          "Dead_Bug"
+        ]
+      },
+      {
+        "title": "Full body B",
+        "keys": [
+          "Dumbbell_Lunges",
+          "Dumbbell_Shoulder_Press",
+          "One-Arm_Dumbbell_Row",
+          "Single_Leg_Glute_Bridge",
+          "Plank"
+        ]
+      },
+      {
+        "title": "Full body C",
+        "keys": [
+          "Goblet_Squat",
+          "Incline_Dumbbell_Press",
+          "One-Arm_Dumbbell_Row",
+          "Butt_Lift_Bridge",
+          "Dead_Bug"
+        ]
+      }
+    ]
+  }
+]

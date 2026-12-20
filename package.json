@@ -1,0 +1,17 @@
+{
+  "name": "forma-ai-trainer",
+  "version": "1.5.17",
+  "private": true,
+  "type": "module",
+  "description": "Forma AI Trainer: personal trainer web app (PWA) with configurable OpenAI-compatible AI assistant and encrypted SQLCipher storage.",
+  "scripts": {
+    "start": "node server.mjs",
+    "demo": "FORMA_DEMO=1 node server.mjs",
+    "seed": "node seed-demo.mjs",
+    "test:smoke": "node tests/smoke-views.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3-multiple-ciphers": "13.0.3"
+  }
+}
